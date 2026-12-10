@@ -1,0 +1,14 @@
+# Deutsch-Jozsa, 3 input qubits (q0-q2) and one ancilla (q3).
+# Oracle f(x) = x0 XOR x1 XOR x2 (balanced): inputs never measure 000.
+X q3
+H q0
+H q1
+H q2
+H q3
+CNOT q0, q3
+CNOT q1, q3
+CNOT q2, q3
+H q0
+H q1
+H q2
+HALT

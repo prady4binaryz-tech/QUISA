@@ -1,0 +1,85 @@
+# Grover search, 3 qubits, marked state 101, 2 iteration(s)
+H q0
+H q1
+H q2
+X q1
+CNOT q1, q2
+TDG q2
+CNOT q0, q2
+T q2
+CNOT q1, q2
+TDG q2
+CNOT q0, q2
+T q1
+T q2
+CNOT q0, q1
+T q0
+TDG q1
+CNOT q0, q1
+X q1
+H q0
+H q1
+H q2
+X q0
+X q1
+X q2
+CNOT q1, q2
+TDG q2
+CNOT q0, q2
+T q2
+CNOT q1, q2
+TDG q2
+CNOT q0, q2
+T q1
+T q2
+CNOT q0, q1
+T q0
+TDG q1
+CNOT q0, q1
+X q0
+X q1
+X q2
+H q0
+H q1
+H q2
+X q1
+CNOT q1, q2
+TDG q2
+CNOT q0, q2
+T q2
+CNOT q1, q2
+TDG q2
+CNOT q0, q2
+T q1
+T q2
+CNOT q0, q1
+T q0
+TDG q1
+CNOT q0, q1
+X q1
+H q0
+H q1
+H q2
+X q0
+X q1
+X q2
+CNOT q1, q2
+TDG q2
+CNOT q0, q2
+T q2
+CNOT q1, q2
+TDG q2
+CNOT q0, q2
+T q1
+T q2
+CNOT q0, q1
+T q0
+TDG q1
+CNOT q0, q1
+X q0
+X q1
+X q2
+H q0
+H q1
+H q2
+HALT

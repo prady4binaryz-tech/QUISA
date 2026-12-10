@@ -1,0 +1,4 @@
+# Bell pair: (|00> + |11>)/sqrt(2)
+H q0
+CNOT q0, q1
+HALT

@@ -1,0 +1,11 @@
+# Teleport RY(1.0)|0> from q0 to q2 using measurement and classical feed-forward.
+RY q0, 1.0
+H q1
+CNOT q1, q2
+CNOT q0, q1
+H q0
+MEAS q0, c0
+MEAS q1, c1
+CIFX q2, c1
+CIFZ q2, c0
+HALT

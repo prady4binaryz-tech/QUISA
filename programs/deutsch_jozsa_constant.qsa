@@ -1,0 +1,11 @@
+# Deutsch-Jozsa with the constant oracle f(x) = 1: inputs always measure 000.
+X q3
+H q0
+H q1
+H q2
+H q3
+X q3
+H q0
+H q1
+H q2
+HALT
